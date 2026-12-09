@@ -6,7 +6,7 @@
   <title>Block West Client Portal</title>
   <meta name="description" content="Your home, your documents and your next steps with Melissa Patterson, Block West Group at eXp Realty." />
   <meta name="robots" content="noindex" />
-  <meta name="theme-color" content="#faf8f5" />
+  <meta name="theme-color" content="#F6F3EE" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Block West" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -17,7 +17,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
   <style>
-    @font-face { font-family: "Magnolia"; src: url("assets/Magnolia.woff2") format("woff2"); font-display: swap; }
     :root {
       --paper: #faf8f5;
       --card: #ffffff;
@@ -272,6 +271,28 @@
     section[data-page].on > *:nth-child(n+6) { animation-delay: .2s; }
     @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+    /* ===== Block West brand standards (Nov 22 2026): Oil, Driftwood, Oyster, Sanderling, Dove, Coral; Lato only; no gradients, no green ===== */
+    :root { --paper: #F6F3EE; --card: #FBFBFB; --sand: #E8E2D9; --driftwood: #8B7B69; --driftwood-deep: #8B7B69; --driftwood-dark: #1F1F1F;
+      --ink: #1F1F1F; --ink-soft: #1F1F1F; --line: #E8E2D9; --done: #8B7B69; --oil: #1F1F1F; --accent: #8B7B69; --accent-soft: #E8E2D9; --coral: #FF7A6A;
+      --shadow: 0 1px 2px rgba(31,31,31,.04), 0 8px 24px rgba(31,31,31,.06); --shadow-lift: 0 2px 4px rgba(31,31,31,.06), 0 14px 32px rgba(31,31,31,.10); }
+    html, body { background: #F6F3EE; }
+    header::after { background: #FF7A6A; }
+    h2::after { background: #E8E2D9; }
+    #deal-card { background: #1F1F1F; color: #FBFBFB; box-shadow: 0 16px 36px rgba(31,31,31,.25); }
+    #deal-card::before { display: none; }
+    #deal-card .eyebrow, #deal-card .countdown { color: #E8E2D9 !important; }
+    #deal-card .countdown strong { color: #FBFBFB; }
+    #deal-card .bar i { background: #FF7A6A; box-shadow: none; }
+    .tile.primary { background: #FF7A6A; box-shadow: 0 12px 28px rgba(31,31,31,.15); }
+    .tile.primary span, .tile.primary b, .tile.primary strong { color: #1F1F1F; }
+    .tile.primary svg { background: rgba(31,31,31,.10); stroke: #1F1F1F; }
+    .btn-dark { background: #1F1F1F; color: #FBFBFB; box-shadow: 0 8px 20px rgba(31,31,31,.2); }
+    .chip { background: #E8E2D9; color: #1F1F1F; }
+    li.now .dot { background: #FF7A6A; border-color: #FF7A6A; }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,122,106,.45), 0 0 0 5px #E8E2D9; } 70% { box-shadow: 0 0 0 12px rgba(255,122,106,0), 0 0 0 5px #E8E2D9; } 100% { box-shadow: 0 0 0 0 rgba(255,122,106,0), 0 0 0 5px #E8E2D9; } }
+    .key-dates b { color: #1F1F1F; }
+    .sheet ol svg { stroke: #1F1F1F; }
   </style>
 </head>
 <body>

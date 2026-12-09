@@ -2,7 +2,7 @@
   "name": "Block West Client Portal",
   "short_name": "Block West",
   "display": "standalone",
-  "background_color": "#faf8f5",
+  "background_color": "#1F1F1F",
   "theme_color": "#faf8f5",
   "icons": [
     { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
