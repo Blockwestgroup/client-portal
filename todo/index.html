@@ -12,13 +12,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
 <script>
   // Opened from the Home Screen (the saved link has ?go=1): jump straight to the list.
-  // While setting up (?setup, or a reload within 2 minutes) stay on this page so
-  // Share > Add to Home Screen has time to work. The saved link carries the setup time.
+  // Setting up: open /todo/?setup, which never jumps away, then Share > Add to Home Screen.
   var LIST = "https://claude.ai/artifact/EDC6kMw5ngSfUdts2wqxVW";
-  var q = location.search, now = Date.now(), t = /[?&]t=(\d+)/.exec(q);
-  var setup = /[?&]setup/.test(q);
-  if (!setup && /[?&]go=1/.test(q) && (!t || now - Number(t[1]) > 120000)) { location.replace(LIST); }
-  else { try { history.replaceState(null, "", "?go=1&t=" + now); } catch (e) {} }
+  var q = location.search;
+  if (/[?&]go=1/.test(q) && !/[?&]setup/.test(q)) { location.replace(LIST); }
+  else { try { history.replaceState(null, "", "?go=1"); } catch (e) {} }
 </script>
 <style>
   :root { --oil: #1F1F1F; --driftwood: #8B7B69; --oyster: #E8E2D9; --sand: #F6F3EE; --dove: #FBFBFB; --coral: #FF7A6A; }
